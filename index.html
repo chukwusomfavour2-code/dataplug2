@@ -1,1 +1,97 @@
-dataplug2.homepage
+build dataplug2.homepage
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DataPlug - Cheap Data in Nigeria</title>
+<style>
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f0f5ff;
+  color: #172554;
+}
+header {
+  background: #0755d9;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+header h1 { font-size: 34px; }
+main {
+  max-width: 480px;
+  margin: 30px auto;
+  padding: 15px;
+}
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+}
+h2 { color: #0755d9; }
+label { display: block; margin-top: 18px; }
+select, input, button {
+  width: 100%;
+  padding: 14px;
+  margin-top: 8px;
+  border-radius: 8px;
+  font-size: 16px;
+}
+select, input { border: 1px solid #ccc; }
+button {
+  background: #0755d9;
+  color: white;
+  border: none;
+  font-weight: bold;
+  margin-top: 22px;
+}
+footer {
+  text-align: center;
+  padding: 25px;
+}
+</style>
+</head>
+<body>
+<header>
+<h1>DataPlug</h1>
+<p>Affordable Airtime and Data in Nigeria</p>
+</header>
+<main>
+<div class="card">
+<h2>Buy Cheap Data</h2>
+
+<label>Choose Network</label>
+<select>
+<option>Select Network</option>
+<option>MTN</option>
+<option>Airtel</option>
+<option>Glo</option>
+<option>9mobile</option>
+</select>
+
+<label>Choose Data Plan</label>
+<select>
+<option>Select Plan</option>
+<option>500MB</option>
+<option>1GB</option>
+<option>2GB</option>
+</select>
+
+<label>Phone Number</label>
+<input type="tel" placeholder="08012345678">
+
+<button onclick="alert('Purchases coming soon!')">
+Continue
+</button>
+
+<p>Cheap Data. Fast Service. Reliable Support.</p>
+</div>
+</main>
+<footer>
+© 2026 DataPlug. All rights reserved.
+</footer>
+</body>
+</html>
